@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herbario Dannita</title>
+  <style>
+    /* Fondo general */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url("plantas2.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #ffffff; /* letras blancas */
+      text-align: center;
+    }
+
+    /* Encabezado */
+    header {
+      background: rgba(58, 90, 64, 0.9); /* verde bosque semitransparente */
+      color: #ffffff;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #ffffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #a3d9a5; /* verde claro al pasar el mouse */
+    }
+
+    /* Secciones */
+    h2 {
+      margin-top: 40px;
+      font-size: 1.8rem;
+      color: #ffffff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    p {
+      font-size: 1.1rem;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    /* Tarjetas de plantas */
+    .card {
+      display: inline-block;
+      background: rgba(0, 0, 0, 0.6); /* fondo semitransparente para que se lea */
+      border-radius: 12px;
+      margin: 20px;
+      padding: 15px;
+      width: 220px;
+      text-align: center;
+      box-shadow: 2px 2px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 4px 4px 18px rgba(0,0,0,0.7);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+      color: #a3d9a5;
+    }
+
+    /* Botones */
+    button {
+      background: #588157; /* verde musgo */
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #344e41; /* verde oscuro */
+    }
+
+    /* Pie de página */
+    footer {
+      background: rgba(58, 90, 64, 0.9);
+      color: #ffffff;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>🌿 Herbario Dannita 🌿</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Acerca</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Sección bienvenida -->
+  <main>
+    <section id="bienvenida">
+      <h2>Bienvenido</h2>
+      <p>Explora el mundo de las plantas y descubre sus secretos.</p>
+    </section>
+
+    <!-- Catálogo de plantas -->
+    <section id="catalogo">
+      <h2>Catálogo de Plantas</h2>
+
+      <div class="card">
+        <img src="planta1.jpg" alt="Helechos">
+        <h3>Helechos</h3>
+        <p>Planta decorativa muy usada en interiores y jardines.</p>
+        <button>Ver más</button>
+      </div>
+
+      <div class="card">
+        <img src="planta2.jpg" alt="Lengua de suegra">
+        <h3>Lengua de suegra</h3>
+        <p>Resistente y purificadora de aire, ideal para el hogar.</p>
+        <button>Ver más</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Herbario Dannita</p>
+  </footer>
+
+</body>
+</html>
